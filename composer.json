@@ -1,0 +1,30 @@
+{
+    "name": "dagasmart/laravel-ip2region",
+    "description": "ip2region 的Laravel扩展包",
+    "type": "library",
+    "require": {
+        "php": ">=7.2"
+    },
+    "require-dev": {
+        "laravel/framework": ">=5.8"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "DagaSmart\\LaravelIp2region\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "MartialBE",
+            "email": "me@xiao5.info"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DagaSmart\\LaravelIp2region\\ServiceProvider"
+            ]
+        }
+    }
+}
